@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+    <h1>ABC Higher Secondary School</h1>
+   
+</header>
+
+
+<header><h1>Student Dashboard</h1></header>
+
+<section id="profile"></section>
+
+<button onclick="location.href='marks.html'">View Marks & Attendance</button>
+<button onclick="logout()">Logout</button>
+
+<script src="script.js"></script>
+<script>
+let s = JSON.parse(localStorage.getItem("student"));
+if(!s) location.href="login.html";
+
+profile.innerHTML = `
+<p><b>Name:</b> ${s.name}</p>
+<p><b>ID:</b> ${s.id}</p>
+<p><b>Class:</b> ${s.class}</p>
+<p><b>Department:</b> ${s.dept}</p>
+`;
+</script>
+
+</body>
+</html>

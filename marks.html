@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+    <h1>ABC Higher Secondary School</h1>
+   
+</header>
+
+
+
+<header><h1>Marks & Attendance</h1></header>
+
+<section id="marks"></section>
+
+<button onclick="logout()">Logout</button>
+
+<script src="script.js"></script>
+<script>
+let s = JSON.parse(localStorage.getItem("student"));
+if(!s) location.href="login.html";
+
+marks.innerHTML = `
+<p>Maths: ${s.marks.math}</p>
+<p>Physics: ${s.marks.phy}</p>
+<p>Chemistry: ${s.marks.chem}</p>
+<p>Attendance: ${s.att}%</p>
+`;
+</script>
+
+</body>
+</html>
